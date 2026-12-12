@@ -21,7 +21,7 @@ A phone number or carrier account can indicate control of a subscription. FireKe
 3. How should the design handle stolen unlocked phones, SIM swaps, number porting, and compromised credential-sync accounts?
 4. What recovery and revocation options would you trust for someone who loses their only phone?
 
-We welcome feedback from authentication, mobile security, accessibility, and account recovery practitioners. Use [GitHub Issues](https://github.com/bootsandstetson-alt/firekey/issues) to share a design concern, platform limitation, or standards reference. Keep credentials and private account details out of public reports.
+We welcome feedback from authentication, mobile security, accessibility, and account recovery practitioners. Use [GitHub Issues](https://github.com/bootsandstetson-alt/firekey/issues) to share a design concern, platform limitation, or standards reference.
 
 ## Technical references
 
